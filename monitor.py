@@ -85,18 +85,22 @@ def fetch_jobs():
     return found
 
 
-def send_sms(message):
-    phone = os.getenv('SMS_PHONE', '').strip()
-    if not phone:
-        raise RuntimeError('Missing SMS_PHONE secret. Use +1 followed by 10 digits.')
-    body = urllib.parse.urlencode({
-        'phone': phone, 'message': message, 'key': 'textbelt',
-    }).encode()
-    req = urllib.request.Request('https://textbelt.com/text', data=body, method='POST')
+def send_alert(message):
+    """Telegram push notification, free and not carrier-SMS dependent."""
+    token = os.getenv('TELEGRAM_BOT_TOKEN', '').strip()
+    chat_id = os.getenv('TELEGRAM_CHAT_ID', '').strip()
+    if not token or not chat_id:
+        raise RuntimeError('Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID repository secrets to enable phone alerts.')
+    data = urllib.parse.urlencode({'chat_id': chat_id, 'text': message,
+                                    'disable_web_page_preview': 'true'}).encode()
+    req = urllib.request.Request(
+        f'https://api.telegram.org/bot{token}/sendMessage', data=data, method='POST')
     with urllib.request.urlopen(req, timeout=30) as response:
         result = json.load(response)
-    print('Textbelt:', json.dumps(result))
-    return bool(result.get('success'))
+    if not result.get('ok'):
+        raise RuntimeError('Telegram did not accept the alert')
+    print('Telegram alert accepted.')
+    return True
 
 
 def main():
@@ -104,12 +108,14 @@ def main():
     print('Qualifying listings in search results:', len(jobs))
     if not STATE.exists():
         STATE.write_text(json.dumps({
-            'seen': sorted(jobs), 'pending': [], 'last_sms_date': '',
+            'seen': sorted(jobs), 'pending': [], 'last_alert_date': '',
         }, indent=2) + '\n')
-        print('Baseline created; no SMS for jobs already live.')
+        print('Baseline created; no alert for jobs already live.')
         return
 
     state = json.loads(STATE.read_text())
+    if 'last_alert_date' not in state:
+        state['last_alert_date'] = state.pop('last_sms_date', '')
     seen = set(state.get('seen', []))
     # Existing pending items may have been queued by older, overly broad filters.
     pending = [item for item in state.get('pending', []) if item['id'] in jobs]
@@ -126,11 +132,11 @@ def main():
     if pending and state.get('last_sms_date') != today:
         item = pending[0]
         message = f"AWS/Amazon NEW GRAD: {item['title']} {item['link']}"
-        if send_sms(message):
+        if send_alert(message):
             pending.pop(0)  # Remove ONLY after confirmed sending.
             state['last_sms_date'] = today
         else:
-            print('SMS unsuccessful; retained for retry.')
+            print('Alert unsuccessful; retained for retry.')
 
     state['seen'] = sorted(seen)
     state['pending'] = pending
