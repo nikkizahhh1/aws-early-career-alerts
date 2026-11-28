@@ -1,4 +1,4 @@
-name: AWS early-career SMS monitor
+name: AWS early-career job alerts
 on:
   schedule:
     - cron: '2/5 * * * *'
@@ -16,9 +16,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check listings and send SMS when new
+      - name: Check listings and notify when new
         env:
-          SMS_PHONE: ${{ secrets.SMS_PHONE }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python monitor.py
       - name: Save seen job IDs
         run: |
