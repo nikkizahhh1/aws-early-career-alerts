@@ -1,15 +1,20 @@
-# Free AWS early-career job SMS monitor
+# AWS early-career SMS monitor
 
-Checks Amazon Jobs approximately every 5 minutes on GitHub Actions (schedules can be delayed). Searches for early-career SA, data science, applied scientist, and related cloud roles. Uses Textbelt's **one free SMS per day**, so this is NOT unlimited SMS.
+A free GitHub Actions job monitor for Amazon/AWS roles suitable for recent graduates. It attempts checks every five minutes, but GitHub Actions schedules may be delayed and Amazon's search endpoint is unofficial and may change or block requests. Not a guarantee of instant detection or eligibility.
 
-## Setup
-1. Create a **public** GitHub repository `aws-early-career-alerts` with default branch `main`.
-2. Upload `monitor.py` and `.github/workflows/monitor.yml` preserving the folder names. (GitHub Add file > Upload files.)
-3. Open repository > Settings > Secrets and variables > Actions > New repository secret.
-4. Name: `SMS_PHONE`. Value: your US phone number with country code, e.g. `+15551234567` (example only).
-5. Open Actions > AWS early-career SMS monitor > Run workflow. First successful run establishes a baseline; no alert for already-listed roles.
-6. Review Actions run logs for the number of matches and errors. After that, new matches can trigger SMS.
+## Set up
 
-**Cautions:** Amazon's undocumented search.json endpoint may change or throttle requests. GitHub scheduled actions may be delayed; GitHub may auto-disable scheduled workflows after 60 days with no repo activity. Textbelt's shared free SMS API is limited to 1 message/day, subject to delivery and availability; it does not guarantee instant delivery. No paid services or billing required for a public repository using standard GitHub-hosted runners.
+1. Create a **public** GitHub repository (standard GitHub-hosted Actions runners are free for public repos).
+2. Upload `monitor.py` and `.github/workflows/monitor.yml`, preserving the folder path. GitHub's web UI can create `.github/workflows/monitor.yml` directly if dotfolders are hidden.
+3. In your repo, go to **Settings → Secrets and variables → Actions → New repository secret**. Add `SMS_PHONE` with `+1XXXXXXXXXX`.
+4. Go to **Actions → AWS early-career SMS monitor → Run workflow**.
+5. The first successful run stores existing matches without texting you. Future new matches are queued, prioritized (SA first, then data/AI, cloud, SWE), and texted, at most **one per UTC day**. Extra matches remain queued instead of being lost.
+6. Verify the run is green. A failed run can indicate the Amazon endpoint was blocked or changed. Do not expect texts until a new matching listing appears.
 
-**Privacy:** Keep your number in a GitHub Actions secret, never in code or repo files.
+## Notes
+
+- Textbelt's free `key=textbelt` is limited to one free SMS/day and may have reliability/rate restrictions; `success` confirms API acceptance, not delivery to your handset. Free SMS availability is not guaranteed indefinitely.
+- If an AWS job isn't in Amazon's search results or lacks early-career wording, this monitor can miss it. It is conservative about internships, but it does **not** prove May 2027 eligibility.
+- Broad search results can contain non-AWS Amazon roles. The script favors AWS descriptions when possible.
+- Do not enter your phone number directly in code; keep it in the GitHub secret.
+- To test SMS, you can temporarily add a new matching item to `pending` in `seen_jobs.json` (after the first run); manually run the workflow. Be aware that this consumes that day's free SMS.
