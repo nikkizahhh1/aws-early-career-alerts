@@ -21,8 +21,11 @@
     "10558918",
     "10558923",
     "10559101",
+    "10564126",
+    "10564128",
     "10567489",
     "10576621",
+    "10577153",
     "10579756",
     "10581072",
     "10583004",
@@ -40,34 +43,6 @@
   ],
   "last_sms_date": "",
   "pending": [
-    {
-      "id": "10490159",
-      "title": "Solutions Architect, Early Career \u2013 [2026-2027], Shanghai",
-      "link": "https://www.amazon.jobs/en/jobs/10490159/solutions-architect-early-career-2026-2027-shanghai",
-      "priority": 0,
-      "aws": true
-    },
-    {
-      "id": "10490165",
-      "title": "Solutions Architect, Early Career \u2013 [2026-2027], Shenzhen",
-      "link": "https://www.amazon.jobs/en/jobs/10490165/solutions-architect-early-career-2026-2027-shenzhen",
-      "priority": 0,
-      "aws": true
-    },
-    {
-      "id": "10490151",
-      "title": "Solutions Architect, Early Career \u2013 [2026-2027], Beijing",
-      "link": "https://www.amazon.jobs/en/jobs/10490151/solutions-architect-early-career-2026-2027-beijing",
-      "priority": 0,
-      "aws": true
-    },
-    {
-      "id": "10581072",
-      "title": "Solutions Architect AGS-Tech, Early Career - 2027 (US)",
-      "link": "https://www.amazon.jobs/en/jobs/10581072/solutions-architect-ags-tech-early-career-2027-us",
-      "priority": 0,
-      "aws": true
-    },
     {
       "id": "10522632",
       "title": "Applied Scientist, Amazon Cryptographic Libraries",
@@ -90,6 +65,13 @@
       "aws": true
     },
     {
+      "id": "10577153",
+      "title": "Software Development Engineer II, Silicon Scan & Fleet Diagnostics, Machine Learning Accelerator Technology Team",
+      "link": "https://www.amazon.jobs/en/jobs/10577153/software-development-engineer-ii-silicon-scan-fleet-diagnostics-machine-learning-accelerator-technology-team",
+      "priority": 1,
+      "aws": true
+    },
+    {
       "id": "10457222",
       "title": "Applied Scientist, Talent Intelligence",
       "link": "https://www.amazon.jobs/en/jobs/10457222/applied-scientist-talent-intelligence",
@@ -100,13 +82,6 @@
       "id": "10601956",
       "title": "Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027, Amazon Dedicated Cloud (ADC)",
       "link": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
-      "priority": 2,
-      "aws": true
-    },
-    {
-      "id": "10529546",
-      "title": "Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2026, Amazon Dedicated Cloud (ADC)",
-      "link": "https://www.amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc",
       "priority": 2,
       "aws": true
     },
@@ -132,37 +107,9 @@
       "aws": true
     },
     {
-      "id": "10496564",
-      "title": "Software Development Engineer, Early Career - 2027, Shanghai",
-      "link": "https://www.amazon.jobs/en/jobs/10496564/software-development-engineer-early-career-2027-shanghai",
-      "priority": 3,
-      "aws": true
-    },
-    {
-      "id": "10583004",
-      "title": "Software Development Engineer, Early Career - 2027 (CAN)",
-      "link": "https://www.amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can",
-      "priority": 3,
-      "aws": true
-    },
-    {
-      "id": "10493864",
-      "title": "Software Development Engineer, Early Career - 2027, Beijing",
-      "link": "https://www.amazon.jobs/en/jobs/10493864/software-development-engineer-early-career-2027-beijing",
-      "priority": 3,
-      "aws": true
-    },
-    {
       "id": "10593902",
       "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
       "link": "https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
-      "priority": 3,
-      "aws": true
-    },
-    {
-      "id": "10513110",
-      "title": "Software Development Engineer, Amazon Leo, Early Career - 2026",
-      "link": "https://www.amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026",
       "priority": 3,
       "aws": true
     },
@@ -188,88 +135,26 @@
       "aws": true
     },
     {
+      "id": "10564126",
+      "title": "Software Development Engineer II , Amazon Fulfillment Technologies - Inbound",
+      "link": "https://www.amazon.jobs/en/jobs/10564126/software-development-engineer-ii-amazon-fulfillment-technologies-inbound",
+      "priority": 3,
+      "aws": true
+    },
+    {
+      "id": "10564128",
+      "title": "Software Development Engineer II , Amazon Fulfillment Technologies - Inbound",
+      "link": "https://www.amazon.jobs/en/jobs/10564128/software-development-engineer-ii-amazon-fulfillment-technologies-inbound",
+      "priority": 3,
+      "aws": true
+    },
+    {
       "id": "10558915",
       "title": "Software Development Engineer I, Annapurna Labs, Early Career - 2027",
       "link": "https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027",
       "priority": 3,
       "aws": false
-    },
-    {
-      "id": "10587445",
-      "title": "2027 AWS Early Career Talent Commercial Sales Representative - German speaker",
-      "link": "https://www.amazon.jobs/en/jobs/10587445/2027-aws-early-career-talent-commercial-sales-representative-german-speaker",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10615609",
-      "title": "2027 AWS Early Career Talent Commercial Sales Representative- Swedish speaker",
-      "link": "https://www.amazon.jobs/en/jobs/10615609/2027-aws-early-career-talent-commercial-sales-representative-swedish-speaker",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10612796",
-      "title": "2027 AWS Early Career Talent Commercial Sales Representative",
-      "link": "https://www.amazon.jobs/en/jobs/10612796/2027-aws-early-career-talent-commercial-sales-representative",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10613974",
-      "title": "2027 AWS Early Career Talent Commercial Sales Representative- French speaker",
-      "link": "https://www.amazon.jobs/en/jobs/10613974/2027-aws-early-career-talent-commercial-sales-representative-french-speaker",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10559101",
-      "title": "Data Engineer, Early Career - 2026 (CAN)",
-      "link": "https://www.amazon.jobs/en/jobs/10559101/data-engineer-early-career-2026-can",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10491304",
-      "title": "Demand Generation Sales Leader, Growth team",
-      "link": "https://www.amazon.jobs/en/jobs/10491304/demand-generation-sales-leader-growth-team",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10557386",
-      "title": "She Builds 1:1 Resume & Interview Coaching, India",
-      "link": "https://www.amazon.jobs/en/jobs/10557386/she-builds-1-1-resume-interview-coaching-india",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10579756",
-      "title": "Junior Formal Verification Engineer, Annapurna Labs",
-      "link": "https://www.amazon.jobs/en/jobs/10579756/junior-formal-verification-engineer-annapurna-labs",
-      "priority": 4,
-      "aws": true
-    },
-    {
-      "id": "10554375",
-      "title": "Financial Analyst Working Student 2027",
-      "link": "https://www.amazon.jobs/en/jobs/10554375/financial-analyst-working-student-2027",
-      "priority": 4,
-      "aws": false
-    },
-    {
-      "id": "10576621",
-      "title": "ASIC Engineer Early Career - 2027, Project Leo",
-      "link": "https://www.amazon.jobs/en/jobs/10576621/asic-engineer-early-career-2027-project-leo",
-      "priority": 4,
-      "aws": false
-    },
-    {
-      "id": "10558918",
-      "title": "ASIC Engineer I, Annapurna Labs, Early Career - 2027",
-      "link": "https://www.amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
-      "priority": 4,
-      "aws": false
     }
-  ]
+  ],
+  "last_alert_date": "2026-11-28"
 }
