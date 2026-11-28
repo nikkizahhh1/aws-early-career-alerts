@@ -1,20 +1,53 @@
-# AWS early-career SMS monitor
+# AWS Early-Career Job Alerts
 
-A free GitHub Actions job monitor for Amazon/AWS roles suitable for recent graduates. It attempts checks every five minutes, but GitHub Actions schedules may be delayed and Amazon's search endpoint is unofficial and may change or block requests. Not a guarantee of instant detection or eligibility.
+A **free** GitHub Actions monitor for **US-based Amazon/AWS early-career technical roles**, with **Telegram phone notifications**.
 
-## Set up
+## What it monitors
 
-1. Create a **public** GitHub repository (standard GitHub-hosted Actions runners are free for public repos).
-2. Upload `monitor.py` and `.github/workflows/monitor.yml`, preserving the folder path. GitHub's web UI can create `.github/workflows/monitor.yml` directly if dotfolders are hidden.
-3. In your repo, go to **Settings → Secrets and variables → Actions → New repository secret**. Add `SMS_PHONE` with `+1XXXXXXXXXX`.
-4. Go to **Actions → AWS early-career SMS monitor → Run workflow**.
-5. The first successful run stores existing matches without texting you. Future new matches are queued, prioritized (SA first, then data/AI, cloud, SWE), and texted, at most **one per UTC day**. Extra matches remain queued instead of being lost.
-6. Verify the run is green. A failed run can indicate the Amazon endpoint was blocked or changed. Do not expect texts until a new matching listing appears.
+- **Priority 1:** Solutions Architect / technical solutions
+- **Priority 2:** Data Science / Applied Science / AI & ML
+- **Priority 3:** Cloud Engineering
+- **Priority 4:** Software Development Engineering (SWE)
 
-## Notes
+It searches Amazon Jobs for full-time early-career opportunities and requires US location evidence. It excludes internships and explicitly senior titles, and skips titles labeled **2026-only**. **A posting does not have to mention 2027** to qualify; many relevant new-grad listings omit a graduation year. Matches are *potentially* suitable for someone graduating in **Spring 2027**, not a verified eligibility determination.
 
-- Textbelt's free `key=textbelt` is limited to one free SMS/day and may have reliability/rate restrictions; `success` confirms API acceptance, not delivery to your handset. Free SMS availability is not guaranteed indefinitely.
-- If an AWS job isn't in Amazon's search results or lacks early-career wording, this monitor can miss it. It is conservative about internships, but it does **not** prove May 2027 eligibility.
-- Broad search results can contain non-AWS Amazon roles. The script favors AWS descriptions when possible.
-- Do not enter your phone number directly in code; keep it in the GitHub secret.
-- To test SMS, you can temporarily add a new matching item to `pending` in `seen_jobs.json` (after the first run); manually run the workflow. Be aware that this consumes that day's free SMS.
+## Setup (one time)
+
+1. Keep this repo **public** for free GitHub-hosted Actions minutes.
+2. Install Telegram and open [@BotFather](https://t.me/BotFather). Send `/newbot` and follow the prompts to create a bot. **Keep the token private.**
+3. Open your new bot in Telegram, tap **Start**, and send a message.
+4. In a browser, open `https://api.telegram.org/botYOUR_TOKEN/getUpdates` (replace `YOUR_TOKEN` locally). Find the numeric `chat.id` in the JSON response. If `result` is empty, message your bot and refresh.
+5. In **GitHub → Settings → Secrets and variables → Actions → New repository secret**, add:
+   - `TELEGRAM_BOT_TOKEN`: the bot token from BotFather
+   - `TELEGRAM_CHAT_ID`: your numeric Telegram chat ID
+6. Open **Actions → AWS early-career job alerts → Run workflow** to test the monitor.
+
+> If you accidentally expose the bot token, revoke it in BotFather and replace the GitHub secret.
+
+## Schedule and notifications
+
+- The workflow requests a run **every five minutes** using GitHub Actions (`.github/workflows/monitor.yml`). GitHub can delay or skip scheduled runs; **instant detection is not guaranteed**.
+- It runs in the cloud; your laptop does **not** need to be on.
+- Newly qualifying postings are compared with IDs recorded in `seen_jobs.json`.
+- The first initialization creates a baseline and does **not** notify for already-live postings.
+- New matches are sorted **SA → Data/AI → Cloud → SWE**, with AWS preference within each category.
+- The script sends **at most one Telegram alert per UTC day**. Further matching jobs are retained in a queue while they remain in monitored results.
+- A successful workflow run **does not prove a Telegram notification was delivered**. To verify, confirm you actually receive a message on your phone. Review **Actions** logs for errors or accepted notifications.
+- The schedule is only verified after **successful runs marked `schedule`** appear in Actions history; manually triggered runs are marked `workflow_dispatch`.
+
+## Limitations
+
+- **Telegram push notifications, not SMS:** Free Textbelt SMS did not work for this setup. Telegram is free, but alerts arrive in Telegram rather than your phone's Messages app.
+- Amazon's `/en/search.json` endpoint is **unofficial** and may change, rate-limit, or block access.
+- The search terms and heuristics are broad but **cannot guarantee coverage** of every US SA posting or perfect Spring 2027 eligibility.
+- Listings missing recognizable US location fields or early-career wording may be missed.
+- A job's presence in search does not independently verify that applications are currently open.
+- This is not a substitute for checking [Amazon Jobs](https://www.amazon.jobs/) directly, especially during expected early-career recruiting windows.
+
+## Files
+
+- `monitor.py` — search, filter, deduplicate, prioritize, and notify.
+- `.github/workflows/monitor.yml` — scheduled and manual GitHub Actions workflow.
+- `seen_jobs.json` — tracked listing IDs and pending alerts, updated by the workflow.
+
+**Cost:** $0 using a public repository, standard GitHub-hosted runners, and Telegram. No AI API or paid SMS provider required.
