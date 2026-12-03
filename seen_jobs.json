@@ -44,13 +44,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10457222",
-      "title": "Applied Scientist, Talent Intelligence",
-      "link": "https://www.amazon.jobs/en/jobs/10457222/applied-scientist-talent-intelligence",
-      "priority": 1,
-      "aws": false
-    },
-    {
       "id": "10601956",
       "title": "Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027, Amazon Dedicated Cloud (ADC)",
       "link": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
@@ -128,5 +121,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-02"
+  "last_alert_date": "2026-12-03"
 }
