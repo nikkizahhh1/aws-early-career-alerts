@@ -44,13 +44,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10601956",
-      "title": "Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027, Amazon Dedicated Cloud (ADC)",
-      "link": "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
-      "priority": 2,
-      "aws": true
-    },
-    {
       "id": "10558923",
       "title": "Cloud Hardware Development Engineer I, Annapurna Labs, Early Career - 2027",
       "link": "https://www.amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027",
@@ -121,5 +114,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-03"
+  "last_alert_date": "2026-12-04"
 }
