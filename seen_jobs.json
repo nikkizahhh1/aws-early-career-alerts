@@ -44,13 +44,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10558923",
-      "title": "Cloud Hardware Development Engineer I, Annapurna Labs, Early Career - 2027",
-      "link": "https://www.amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027",
-      "priority": 2,
-      "aws": false
-    },
-    {
       "id": "10583340",
       "title": "Software Development Engineer, Early Career - 2027 (US)",
       "link": "https://www.amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us",
@@ -114,5 +107,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-04"
+  "last_alert_date": "2026-12-05"
 }
