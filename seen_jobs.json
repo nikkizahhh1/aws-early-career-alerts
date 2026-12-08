@@ -44,13 +44,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10593902",
-      "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
-      "link": "https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
-      "priority": 3,
-      "aws": true
-    },
-    {
       "id": "10595839",
       "title": "Software Development Engineer (Embedded Systems) Early Career - 2027 (US)",
       "link": "https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
@@ -93,5 +86,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-07"
+  "last_alert_date": "2026-12-08"
 }
