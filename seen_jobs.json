@@ -44,13 +44,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10595839",
-      "title": "Software Development Engineer (Embedded Systems) Early Career - 2027 (US)",
-      "link": "https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
-      "priority": 3,
-      "aws": true
-    },
-    {
       "id": "10597803",
       "title": "Software Development Engineer, Amazon Leo, Early Career - 2027 (US)",
       "link": "https://www.amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us",
@@ -86,5 +79,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-08"
+  "last_alert_date": "2026-12-09"
 }
