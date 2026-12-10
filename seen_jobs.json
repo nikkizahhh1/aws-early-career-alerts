@@ -39,17 +39,12 @@
     "10601956",
     "10612796",
     "10613974",
-    "10615609"
+    "10615609",
+    "10624863",
+    "10624864"
   ],
   "last_sms_date": "",
   "pending": [
-    {
-      "id": "10597803",
-      "title": "Software Development Engineer, Amazon Leo, Early Career - 2027 (US)",
-      "link": "https://www.amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us",
-      "priority": 3,
-      "aws": true
-    },
     {
       "id": "10598021",
       "title": "Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)",
@@ -72,6 +67,20 @@
       "aws": true
     },
     {
+      "id": "10624864",
+      "title": "Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027",
+      "link": "https://www.amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+      "priority": 3,
+      "aws": true
+    },
+    {
+      "id": "10624863",
+      "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
+      "link": "https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+      "priority": 3,
+      "aws": true
+    },
+    {
       "id": "10558915",
       "title": "Software Development Engineer I, Annapurna Labs, Early Career - 2027",
       "link": "https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027",
@@ -79,5 +88,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-09"
+  "last_alert_date": "2026-12-10"
 }
