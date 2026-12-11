@@ -46,13 +46,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10598021",
-      "title": "Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)",
-      "link": "https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us",
-      "priority": 3,
-      "aws": true
-    },
-    {
       "id": "10564126",
       "title": "Software Development Engineer II , Amazon Fulfillment Technologies - Inbound",
       "link": "https://www.amazon.jobs/en/jobs/10564126/software-development-engineer-ii-amazon-fulfillment-technologies-inbound",
@@ -88,5 +81,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-10"
+  "last_alert_date": "2026-12-11"
 }
