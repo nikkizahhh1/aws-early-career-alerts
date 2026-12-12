@@ -46,13 +46,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10564126",
-      "title": "Software Development Engineer II , Amazon Fulfillment Technologies - Inbound",
-      "link": "https://www.amazon.jobs/en/jobs/10564126/software-development-engineer-ii-amazon-fulfillment-technologies-inbound",
-      "priority": 3,
-      "aws": true
-    },
-    {
       "id": "10564128",
       "title": "Software Development Engineer II , Amazon Fulfillment Technologies - Inbound",
       "link": "https://www.amazon.jobs/en/jobs/10564128/software-development-engineer-ii-amazon-fulfillment-technologies-inbound",
@@ -81,5 +74,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-11"
+  "last_alert_date": "2026-12-12"
 }
