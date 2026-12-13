@@ -46,13 +46,6 @@
   "last_sms_date": "",
   "pending": [
     {
-      "id": "10564128",
-      "title": "Software Development Engineer II , Amazon Fulfillment Technologies - Inbound",
-      "link": "https://www.amazon.jobs/en/jobs/10564128/software-development-engineer-ii-amazon-fulfillment-technologies-inbound",
-      "priority": 3,
-      "aws": true
-    },
-    {
       "id": "10624864",
       "title": "Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027",
       "link": "https://www.amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
@@ -74,5 +67,5 @@
       "aws": false
     }
   ],
-  "last_alert_date": "2026-12-12"
+  "last_alert_date": "2026-12-13"
 }
