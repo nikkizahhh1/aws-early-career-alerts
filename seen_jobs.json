@@ -44,14 +44,6 @@
     "10624864"
   ],
   "last_sms_date": "",
-  "pending": [
-    {
-      "id": "10558915",
-      "title": "Software Development Engineer I, Annapurna Labs, Early Career - 2027",
-      "link": "https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027",
-      "priority": 3,
-      "aws": false
-    }
-  ],
-  "last_alert_date": "2026-12-15"
+  "pending": [],
+  "last_alert_date": "2026-12-16"
 }
